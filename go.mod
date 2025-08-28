@@ -1,6 +1,6 @@
 module github.com/openimsdk/openim-sdk-core/v3
 
-go 1.18
+go 1.24.0
 
 require (
 	github.com/golang/protobuf v1.5.3
@@ -13,14 +13,14 @@ require (
 	nhooyr.io/websocket v1.8.10
 )
 
-require golang.org/x/net v0.19.0
+require golang.org/x/net v0.43.0
 
 require (
 	github.com/OpenIMSDK/protocol v0.0.40
 	github.com/OpenIMSDK/tools v0.0.24
-	github.com/google/go-cmp v0.5.9
+	github.com/google/go-cmp v0.6.0
 	github.com/patrickmn/go-cache v2.1.0+incompatible
-	golang.org/x/image v0.14.0
+	golang.org/x/image v0.30.0
 	gorm.io/gorm v1.23.8
 )
 
@@ -34,8 +34,12 @@ require (
 	go.uber.org/atomic v1.7.0 // indirect
 	go.uber.org/multierr v1.6.0 // indirect
 	go.uber.org/zap v1.24.0 // indirect
-	golang.org/x/sys v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/mobile v0.0.0-20250813145510-f12310a0cfd9 // indirect
+	golang.org/x/mod v0.27.0 // indirect
+	golang.org/x/sync v0.16.0 // indirect
+	golang.org/x/sys v0.35.0 // indirect
+	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/tools v0.36.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20230717213848-3f92550aa753 // indirect
 	google.golang.org/grpc v1.56.2 // indirect
 )
