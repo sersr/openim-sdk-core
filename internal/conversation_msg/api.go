@@ -620,7 +620,7 @@ func (c *Conversation) sendMessageToServer(ctx context.Context, s *sdk_struct.Ms
 		utils.SetSwitchFromOptions(options, constant.IsConversationUpdate, false)
 		utils.SetSwitchFromOptions(options, constant.IsSenderConversationUpdate, false)
 		utils.SetSwitchFromOptions(options, constant.IsUnreadCount, false)
-		utils.SetSwitchFromOptions(options, constant.IsOfflinePush, false)
+		// utils.SetSwitchFromOptions(options, constant.IsOfflinePush, false)
 	}
 	//Protocol conversion
 	var wsMsgData sdkws.MsgData

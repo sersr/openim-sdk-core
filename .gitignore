@@ -170,5 +170,7 @@ fabric.properties
 # https://plugins.jetbrains.com/plugin/12206-codestream
 .idea/codestream.xml
 
-# Mac Desktop Services Store
-.DS_Store
+/*.jar
+/*.aar
+/build
+**/.DS_Store
