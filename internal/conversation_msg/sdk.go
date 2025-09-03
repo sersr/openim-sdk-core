@@ -17,6 +17,14 @@ package conversation_msg
 import (
 	"context"
 	"fmt"
+	"net/url"
+	"os"
+	"path/filepath"
+	"sort"
+	"strings"
+	"sync"
+	"time"
+
 	"github.com/openimsdk/openim-sdk-core/v3/internal/file"
 	"github.com/openimsdk/openim-sdk-core/v3/open_im_sdk_callback"
 	"github.com/openimsdk/openim-sdk-core/v3/pkg/common"
@@ -28,13 +36,6 @@ import (
 	"github.com/openimsdk/openim-sdk-core/v3/pkg/server_api_params"
 	"github.com/openimsdk/openim-sdk-core/v3/pkg/utils"
 	"github.com/openimsdk/openim-sdk-core/v3/sdk_struct"
-	"net/url"
-	"os"
-	"path/filepath"
-	"sort"
-	"strings"
-	"sync"
-	"time"
 
 	"github.com/OpenIMSDK/tools/log"
 
@@ -720,7 +721,7 @@ func (c *Conversation) sendMessageToServer(ctx context.Context, s *sdk_struct.Ms
 		utils.SetSwitchFromOptions(options, constant.IsConversationUpdate, false)
 		utils.SetSwitchFromOptions(options, constant.IsSenderConversationUpdate, false)
 		utils.SetSwitchFromOptions(options, constant.IsUnreadCount, false)
-		utils.SetSwitchFromOptions(options, constant.IsOfflinePush, false)
+		// utils.SetSwitchFromOptions(options, constant.IsOfflinePush, false)
 	}
 	//Protocol conversion
 	var wsMsgData sdkws.MsgData
